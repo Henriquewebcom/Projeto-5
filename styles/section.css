@@ -1,0 +1,15 @@
+section {
+  text-align: center;
+}
+
+h1 {
+  font: var(--subtitle);
+  font-size: 20px;
+  line-height: 120%;
+  font-weight: regular;
+  color: var(--red);
+}
+
+div {
+  padding-bottom: 80px;
+}
